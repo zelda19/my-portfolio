@@ -4,58 +4,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cee Jay Maghanoy | IT Support & Sysadmin</title>
-    <meta name="description" content="BS IT graduate and CCNA certified. Linux, networking, and self-hosted Docker services. Open to entry-level IT support and sysadmin roles in Metro Manila.">
+    <meta name="description" content="BS IT graduate with Cisco networking coursework. Linux, networking, and self-hosted Docker services. Open to entry-level IT support and sysadmin roles in Metro Manila.">
+    <meta name="theme-color" content="#050505">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Cee Jay Maghanoy | IT Support & Sysadmin">
-    <meta property="og:description" content="CCNA certified BS IT graduate. Linux, networking, and self-hosted Docker services.">
+    <meta property="og:description" content="BS IT graduate. Linux, networking, and self-hosted Docker services.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23b6f03c' d='M50 10L70 45H30zM30 50L50 85H10zM70 50L90 85H50z'/%3E%3C/svg%3E">
+
+    <script>document.documentElement.classList.add('js');</script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path fill='%23b6f03c' d='M50 10L70 45H30zM30 50L50 85H10zM70 50L90 85H50z'/></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <a href="#main" class="skip-link">Skip to content</a>
+
     <header class="nav">
-        <nav class="nav__inner">
+        <nav class="nav__inner" aria-label="Main">
             <a href="#home" class="nav__logo">CJM</a>
             <ul class="nav__links">
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#homelab">Homelab</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
-    <section class="hero" id="home">
-        <div class="hero__inner">
-            <div class="hero__content">
-                <p class="footer__quote">
-                    It's dangerous to go alone! Take this.
-                    <svg viewBox="0 0 16 32" aria-hidden="true"><path d="M8 0l3 5v15H5V5z"/><rect x="1" y="20" width="14" height="3"/><rect x="7" y="23" width="2" height="6"/><rect x="6" y="29" width="4" height="2"/></svg>
-                </p>
-                <h1 class="hero__title">Cee Jay<br>Maghanoy</h1>
-                <p class="hero__subtitle">BS IT graduate and CCNA certified. I run Linux servers, troubleshoot networks and hardware, and self-host my own services in Docker.</p>
-                <div class="hero__actions">
-                    <a href="#projects" class="btn btn--primary">View projects</a>
-                    <a href="assets/Cee%20jay%20maghanoy_resume.pdf" class="btn btn--secondary" download>Download resume</a>
-                </div>
-                <div class="hero__highlights">
-                    <span class="pill">CCNA</span>
-                    <span class="pill">Linux / CLI</span>
-                    <span class="pill">Docker & self-hosting</span>
-                </div>
-                <ul class="facts">
-                    <li>Metro Manila, PH</li>
-                    <li>Open to shifting schedules</li>
-                    <li>Available immediately</li>
-                </ul>
-                <p class="hero__learning"><span>learning:</span> Python, cloud fundamentals</p>
-            </div>
 
-            <div class="hero__terminal frame" aria-label="System info from my laptop">
-                <div class="terminal__caption">[ame@archlinux] live setup</div>
-                <div class="terminal__body" id="term">
-<pre class="ascii-art tl">
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="hero__inner">
+                <div class="hero__content">
+                    <p class="hero__quote">
+                        It's dangerous to go alone! Take this.
+                        <svg viewBox="0 0 16 32" width="7" height="14" aria-hidden="true"><path d="M8 0l3 5v15H5V5z"/><rect x="1" y="20" width="14" height="3"/><rect x="7" y="23" width="2" height="6"/><rect x="6" y="29" width="4" height="2"/></svg>
+                    </p>
+                    <h1 class="hero__title">Cee Jay<br>Maghanoy</h1>
+                    <p class="hero__subtitle">BS IT graduate with Cisco networking training. I run Linux servers, troubleshoot networks and hardware, and self-host my own services in Docker.</p>
+                    <div class="hero__actions">
+                        <a href="#projects" class="btn btn--primary">View projects</a>
+                        <a href="assets/Cee%20jay%20maghanoy_resume.pdf" class="btn btn--secondary" target="_blank" rel="noopener">View resume</a>
+                    </div>
+                    <div class="hero__highlights">
+                        <span class="pill">Cisco networking</span>
+                        <span class="pill">Linux / CLI</span>
+                        <span class="pill">Docker & self-hosting</span>
+                    </div>
+                    <ul class="facts">
+                        <li>Rizal, PH</li>
+                        <li>Open to shifting schedules</li>
+                        <li>Available immediately</li>
+                    </ul>
+                    <p class="hero__learning"><span>learning:</span> Python, C, cloud fundamentals</p>
+                </div>
+
+                <div class="hero__terminal frame" role="group" aria-label="System info from my laptop">
+                    <div class="terminal__caption">[ame@archlinux] live setup</div>
+                    <div class="terminal__body" id="term">
+<pre class="ascii-art tl" aria-hidden="true">
 ⠀⠀⠀⢀⡴⠲⣄⠀⠀⢀⡶⠲⡄⠀⣀⣀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⣀⣀⣀⣾⠁⠀⠹⠿⠟⠟⠀⠀⠙⣛⣉⡻⠿⠋⣿⣷⢦⣄⠀⠀⠀⠀⠀⠀
 ⠭⠭⣽⠇⠀⠶⠀⢴⣦⠀⠶⠆⠸⠯⠭⠄⠀⠀⠀⠀⠀⠙⢧⡀⠀⢀⣤⣤
@@ -65,138 +75,152 @@
 ⠀⠀⠈⠳⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠟⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠉⠿⠟⠛⠛⠻⠾⠛⠛⠛⠛⠻⠟⠛⠛⠻⠾⠃⠀⠀⠀⠀⠀⠀
 </pre>
-                    <div class="tl term-user">ame@archlinux</div>
-                    <div class="tl"><span class="term-label">OS:</span> Arch Linux x86_64</div>
-                    <div class="tl"><span class="term-label">Kernel:</span> Linux 7.3.3-1-cachyos</div>
-                    <div class="tl"><span class="term-label">Packages:</span> 1456 (pacman), 10 (flatpak), 8 (appimage)</div>
-                    <div class="tl"><span class="term-label">Shell:</span> fish 4.9.3</div>
-                    <div class="tl"><span class="term-label">WM:</span> KWin (Wayland)</div>
-                    <div class="tl"><span class="term-label">Terminal:</span> kitty 0.50.0</div>
-                    <div class="tl"><span class="term-label">CPU:</span> AMD Ryzen 5 PRO 3500U (8) @ 3.70 GHz</div>
-                    <div class="tl"><span class="term-label">GPU:</span> AMD Radeon Vega 8 Graphics</div>
-                    <div class="tl"><span class="term-label">Memory:</span> 3.30 GiB / 21.40 GiB</div>
-                    <div class="tl"><span class="term-user">ame@archlinux</span> <span class="term-path">~&gt;</span> <span class="cursor">|</span></div>
+                        <div class="tl term-user">ame@archlinux</div>
+                        <div class="tl"><span class="term-label">OS:</span> Arch Linux x86_64</div>
+                        <div class="tl"><span class="term-label">Kernel:</span> Linux 7.3.3-1-cachyos</div>
+                        <div class="tl"><span class="term-label">Shell:</span> fish </div>
+                        <div class="tl"><span class="term-label">WM:</span> niri</div>
+                        <div class="tl"><span class="term-label">Terminal:</span> kitty </div>
+                        <div class="tl"><span class="term-label">CPU:</span> AMD Ryzen 5 PRO 3500U (8) @ 3.70 GHz</div>
+                        <div class="tl"><span class="term-label">GPU:</span> AMD Radeon Vega 8 Graphics</div>
+                        <div class="tl"><span class="term-label">Memory:</span> 1.30 GiB / 21.40 GiB</div>
+                        <div class="tl"><span class="term-user">ame@archlinux</span> <span class="term-path">~&gt;</span> <span class="cursor">|</span></div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section" id="projects">
-        <div class="container">
-            <h2 class="section__title">Projects</h2>
-            <div class="projects">
+        <section class="section" id="projects">
+            <div class="container">
+                <h2 class="section__title">Projects</h2>
+                <div class="projects">
 
-                <article class="project">
-                    <div class="project__preview">
-                        <span>Vaultwarden<br>+ Caddy</span>
-                        <img src="assets/vaultwarden.png" alt="Vaultwarden login screen" loading="lazy" onerror="this.remove()">
-                    </div>
-                    <div class="project__body">
-                        <h3 class="project__title">Bitwarden / Vaultwarden</h3>
-                        <p class="project__desc">Self-hosted password manager behind a Caddy reverse proxy with automatic local HTTPS. State and database live on an external SSD.</p>
-                        <div class="tags"><span class="tag">Docker</span><span class="tag">Caddy</span><span class="tag">Self-hosting</span></div>
-                        <a href="https://github.com/zelda19/bitwarden-ame" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
-                    </div>
-                </article>
+                    <article class="project">
+                        <div class="project__preview">
+                            <span>Vaultwarden<br>+ Caddy</span>
+                            <img src="assets/vaultwarden.png" alt="Vaultwarden login screen" loading="lazy" onerror="this.remove()">
+                        </div>
+                        <div class="project__body">
+                            <h3 class="project__title">Bitwarden / Vaultwarden</h3>
+                            <p class="project__desc">Self-hosted password manager behind a Caddy reverse proxy with automatic local HTTPS. State and database live on an external SSD.</p>
+                            <div class="tags"><span class="tag">Docker</span><span class="tag">Caddy</span><span class="tag">Self-hosting</span></div>
+                            <a href="https://github.com/zelda19/bitwarden-ame" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
+                        </div>
+                    </article>
 
-                <article class="project">
-                    <div class="project__preview">
-                        <span>AdGuard<br>Home</span>
-                        <img src="assets/adguard.png" alt="AdGuard Home dashboard" loading="lazy" onerror="this.remove()">
-                    </div>
-                    <div class="project__body">
-                        <h3 class="project__title">Self-hosted DNS & AdGuard Home</h3>
-                        <p class="project__desc">DNS filtering stack with AdGuard Home as a recursive resolver, so the local network no longer depends on third-party DNS providers.</p>
-                        <div class="tags"><span class="tag">Docker</span><span class="tag">AdGuard Home</span><span class="tag">Linux</span></div>
-                        <a href="https://github.com/zelda19/adguardhome-ame" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
-                    </div>
-                </article>
+                    <article class="project">
+                        <div class="project__preview">
+                            <span>AdGuard<br>Home</span>
+                            <img src="assets/adguard.png" alt="AdGuard Home dashboard" loading="lazy" onerror="this.remove()">
+                        </div>
+                        <div class="project__body">
+                            <h3 class="project__title">Self-hosted DNS & AdGuard Home</h3>
+                            <p class="project__desc">DNS filtering stack with AdGuard Home as a recursive resolver, so the local network no longer depends on third-party DNS providers.</p>
+                            <div class="tags"><span class="tag">Docker</span><span class="tag">AdGuard Home</span><span class="tag">Linux</span></div>
+                            <a href="https://github.com/zelda19/adguardhome-ame" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
+                        </div>
+                    </article>
 
-                <article class="project">
-                    <div class="project__preview">
-                        <span>Jellyfin</span>
-                        <img src="assets/jellyfin.png" alt="Jellyfin home screen" loading="lazy" onerror="this.remove()">
-                    </div>
-                    <div class="project__body">
-                        <h3 class="project__title">Jellyfin Media Server</h3>
-                        <p class="project__desc">Containerized media server with persistent volume mapping and multi-user playback across the local network.</p>
-                        <div class="tags"><span class="tag">Docker</span><span class="tag">Jellyfin</span><span class="tag">Self-hosting</span></div>
-                        <a href="https://github.com/zelda19/jellyfin-docker" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
-                    </div>
-                </article>
+                    <article class="project">
+                        <div class="project__preview">
+                            <span>Jellyfin</span>
+                            <img src="assets/jellyfin.png" alt="Jellyfin home screen" loading="lazy" onerror="this.remove()">
+                        </div>
+                        <div class="project__body">
+                            <h3 class="project__title">Jellyfin Media Server</h3>
+                            <p class="project__desc">Containerized media server with persistent volume mapping and multi-user playback across the local network.</p>
+                            <div class="tags"><span class="tag">Docker</span><span class="tag">Jellyfin</span><span class="tag">Self-hosting</span></div>
+                            <a href="https://github.com/zelda19/jellyfin-docker" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
+                        </div>
+                    </article>
+                    
+                    <article class="project">
+                        <div class="project__preview">
+                            <span>OpenCode<br>AI Workflow</span>
+                            <img src="assets/opencode.png" alt="OpenCode running on Arch Linux" loading="lazy" onerror="this.remove()">
+                        </div>
+                        <div class="project__body">
+                            <h3 class="project__title">OpenCode AI Workflow</h3>
+                            <p class="project__desc">Agent setup on Arch Linux with three role-based agents, each pinned to a different model, plus a custom skill that cleans the system only after approval. Includes a documented test run with a failure and its fix.</p>
+                            <div class="tags"><span class="tag">OpenCode</span><span class="tag">AI agents</span><span class="tag">Arch Linux</span></div>
+                            <a href="https://github.com/zelda19/opencode-ai-workflow" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
+                        </div>
+                    </article>
 
-            </div>
-        </div>
-    </section>
-
-    <section class="section" id="homelab">
-        <div class="container">
-            <h2 class="section__title">How my homelab fits together</h2>
-            <figure class="diagram">
-                <div class="diagram__scroll">
-                <svg viewBox="0 0 760 270" role="img" aria-label="Network diagram: Internet to router to Arch Linux laptop, which runs Docker containers for Caddy, Vaultwarden, AdGuard Home and Jellyfin, with an external SSD for data.">
-                    <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow"/></marker></defs>
-                    <rect x="480" y="10" width="260" height="250" class="d-group"/>
-                    <text x="496" y="30" class="d-label">Docker</text>
-                    <g class="d-node"><rect x="20" y="118" width="110" height="44"/><text x="75" y="145">Internet</text></g>
-                    <g class="d-node"><rect x="170" y="118" width="110" height="44"/><text x="225" y="145">Router</text></g>
-                    <g class="d-node d-hot"><rect x="320" y="118" width="130" height="44"/><text x="385" y="145">Arch laptop</text></g>
-                    <g class="d-node"><rect x="320" y="206" width="130" height="44"/><text x="385" y="233">External SSD</text></g>
-                    <g class="d-node"><rect x="500" y="42" width="220" height="40"/><text x="610" y="67">Caddy · reverse proxy</text></g>
-                    <g class="d-node"><rect x="500" y="98" width="220" height="40"/><text x="610" y="123">Vaultwarden</text></g>
-                    <g class="d-node"><rect x="500" y="154" width="220" height="40"/><text x="610" y="179">AdGuard Home · DNS</text></g>
-                    <g class="d-node"><rect x="500" y="210" width="220" height="40"/><text x="610" y="235">Jellyfin</text></g>
-                    <g class="d-line" marker-end="url(#arr)">
-                        <path d="M130 140H170" marker-end="url(#arr)"/>
-                        <path d="M280 140H320" marker-end="url(#arr)"/>
-                        <path d="M450 140H480" marker-end="url(#arr)"/>
-                        <path d="M385 162V206" marker-end="url(#arr)"/>
-                        <path d="M610 82V98" marker-end="url(#arr)"/>
-                    </g>
-                </svg>
-                </div>
-                <figcaption>Caddy fronts Vaultwarden with local HTTPS. AdGuard Home answers DNS for the LAN. Vaultwarden data lives on the external SSD.</figcaption>
-            </figure>
-        </div>
-    </section>
-
-    <section class="section" id="skills">
-        <div class="container">
-            <h2 class="section__title">Technical skills</h2>
-            <dl class="skills">
-                <div class="skills__row"><dt>Operating systems</dt><dd>Linux (CachyOS, Arch, Fedora, Mint), Windows 11/10, Bash/Fish CLI administration</dd></div>
-                <div class="skills__row"><dt>Networking</dt><dd>CCNA certified, TCP/IP, static routing, DNS, firewall setup, network troubleshooting</dd></div>
-                <div class="skills__row"><dt>Containers & self-hosting</dt><dd>Docker, Docker Compose, Caddy reverse proxy, Vaultwarden, AdGuard Home, Jellyfin</dd></div>
-                <div class="skills__row"><dt>Development & tools</dt><dd>Python, Git, JavaScript, HTML/CSS, VirtualBox, VS Code</dd></div>
-            </dl>
-        </div>
-    </section>
-
-    <section class="section" id="experience">
-        <div class="container">
-            <h2 class="section__title">Experience & credentials</h2>
-            <div class="exp">
-                <div class="info-card frame">
-                    <span class="info-card__type">Work experience</span>
-                    <h3 class="info-card__title">IT Intern, National Water Resources Board (NWRB)</h3>
-                    <p class="info-card__date">October 2025 - December 2025</p>
-                    <ul class="info-card__list">
-                        <li>Supported 50+ employees with hardware, software, and local network troubleshooting.</li>
-                        <li>Assisted IT staff with data center infrastructure monitoring and server room checks.</li>
-                    </ul>
-                </div>
-                <div class="info-card frame">
-                    <span class="info-card__type">Certification & education</span>
-                    <h3 class="info-card__title">Cisco Certified Network Associate (CCNA)</h3>
-                    <p class="info-card__desc">Completed Introduction to Networks and Introduction to Cybersecurity</p>
-                    <h3 class="info-card__title">BS in Information Technology</h3>
-                    <p class="info-card__desc">ICCT Colleges (graduated December 2025)</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-       <footer class="footer" id="contact">
+        <section class="section" id="homelab">
+            <div class="container">
+                <h2 class="section__title">How my homelab fits together</h2>
+                <figure class="diagram">
+                    <div class="diagram__scroll">
+                        <svg viewBox="0 0 760 270" role="img" aria-label="Network diagram: Internet to router to Arch Linux laptop, which runs Docker containers for Caddy, Vaultwarden, AdGuard Home and Jellyfin, with an external SSD for data.">
+                            <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow"/></marker></defs>
+                            <rect x="480" y="10" width="260" height="250" class="d-group"/>
+                            <text x="496" y="30" class="d-label">Docker</text>
+                            <g class="d-node"><rect x="20" y="118" width="110" height="44"/><text x="75" y="145">Internet</text></g>
+                            <g class="d-node"><rect x="170" y="118" width="110" height="44"/><text x="225" y="145">Router</text></g>
+                            <g class="d-node d-hot"><rect x="320" y="118" width="130" height="44"/><text x="385" y="145">Arch laptop</text></g>
+                            <g class="d-node"><rect x="320" y="206" width="130" height="44"/><text x="385" y="233">External SSD</text></g>
+                            <g class="d-node"><rect x="500" y="42" width="220" height="40"/><text x="610" y="67">Caddy · reverse proxy</text></g>
+                            <g class="d-node"><rect x="500" y="98" width="220" height="40"/><text x="610" y="123">Vaultwarden</text></g>
+                            <g class="d-node"><rect x="500" y="154" width="220" height="40"/><text x="610" y="179">AdGuard Home · DNS</text></g>
+                            <g class="d-node"><rect x="500" y="210" width="220" height="40"/><text x="610" y="235">Jellyfin</text></g>
+                            <g class="d-line">
+                                <path d="M130 140H170" marker-end="url(#arr)"/>
+                                <path d="M280 140H320" marker-end="url(#arr)"/>
+                                <path d="M450 140H480" marker-end="url(#arr)"/>
+                                <path d="M385 162V206" marker-end="url(#arr)"/>
+                                <path d="M610 82V98" marker-end="url(#arr)"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <figcaption>Caddy fronts Vaultwarden with local HTTPS. AdGuard Home answers DNS for the LAN. Vaultwarden data lives on the external SSD.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="container">
+                <h2 class="section__title">Technical skills</h2>
+                <dl class="skills">
+                    <div class="skills__row"><dt>Operating systems</dt><dd>Linux (CachyOS, Arch, Fedora, Mint), Windows 11/10, Bash/Fish CLI administration</dd></div>
+                    <div class="skills__row"><dt>Networking</dt><dd>Cisco networking coursework, TCP/IP, static routing, DNS, firewall setup, network troubleshooting</dd></div>
+                    <div class="skills__row"><dt>Containers & self-hosting</dt><dd>Docker, Docker Compose, Caddy reverse proxy, Vaultwarden, AdGuard Home, Jellyfin</dd></div>
+                    <div class="skills__row"><dt>Development & tools</dt><dd>Python, Git, JavaScript, HTML/CSS, VirtualBox, VS Code</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="container">
+                <h2 class="section__title">Experience & credentials</h2>
+                <div class="exp">
+                    <div class="info-card frame">
+                        <span class="info-card__type">Work experience</span>
+                        <h3 class="info-card__title">IT Intern, National Water Resources Board (NWRB)</h3>
+                        <p class="info-card__date">October 2025 - December 2025</p>
+                        <ul class="info-card__list">
+                            <li>Supported 50+ employees with hardware, software, and local network troubleshooting.</li>
+                            <li>Assisted IT staff with data center infrastructure monitoring and server room checks.</li>
+                        </ul>
+                    </div>
+                    <div class="info-card frame">
+                        <span class="info-card__type">Certification & education</span>
+                        <h3 class="info-card__title">Cisco Networking Academy</h3>
+                        <p class="info-card__desc">Completed Introduction to Networks (CCNA) and Introduction to Cybersecurity</p>
+                        <div class="info-card__divider"></div>
+                        <h3 class="info-card__title">BS in Information Technology</h3>
+                        <p class="info-card__desc">ICCT Colleges (graduated December 2025)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
         <div class="container">
             <h2 class="footer__title">Contact me</h2>
             <p class="footer__desc">Open to entry-level IT support, sysadmin, and networking roles.</p>

@@ -32,6 +32,15 @@ a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
+/* Skip link (keyboard users) */
+.skip-link {
+    position: absolute; left: 12px; top: -60px; z-index: 200;
+    background: var(--accent); color: #000; font-weight: 700;
+    padding: 8px 16px; border-radius: 4px;
+    transition: top 0.2s;
+}
+.skip-link:focus { top: 12px; }
+
 /* Crosshair corners, used on key panels */
 .frame { position: relative; }
 .frame::before, .frame::after {
@@ -49,6 +58,7 @@ ul { list-style: none; }
     position: sticky; top: 0; z-index: 100;
     height: var(--header);
     background: rgba(5, 5, 5, 0.85);
+    -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--line);
 }
@@ -72,16 +82,12 @@ ul { list-style: none; }
     max-width: var(--max); width: 100%;
     display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center;
 }
-.hero__badge {
-    display: inline-flex; align-items: center; gap: 8px;
-    font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent);
-    border: 1px solid var(--line-strong);
-    padding: 6px 14px; border-radius: 999px; margin-bottom: 24px;
+.hero__quote {
+    font-family: 'Press Start 2P', var(--font-mono);
+    font-size: 0.7rem; line-height: 1.8; color: var(--accent);
+    margin-bottom: 20px;
 }
-.status-dot {
-    width: 8px; height: 8px; border-radius: 50%;
-    background: var(--accent); box-shadow: 0 0 8px 2px var(--accent);
-}
+.hero__quote svg { height: 1.2em; width: auto; vertical-align: middle; margin-left: 8px; fill: currentColor; }
 .hero__title {
     font-size: clamp(3rem, 7vw, 5.5rem);
     font-weight: 700; line-height: 0.98; letter-spacing: -2px;
@@ -94,9 +100,14 @@ ul { list-style: none; }
     font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted);
     border: 1px solid var(--line-strong); padding: 5px 12px; border-radius: 4px;
 }
+.facts { display: flex; gap: 8px 20px; flex-wrap: wrap; margin-top: 22px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+.facts li::before { content: "▸ "; color: var(--accent); }
+.hero__learning { margin-top: 12px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+.hero__learning span { color: var(--accent); }
 
 /* Terminal: the one memorable element */
 .hero__terminal {
+    min-width: 0; /* lets the grid column shrink so the terminal scrolls instead of overflowing */
     background: var(--bg-card);
     border: 1px solid var(--line-strong);
     padding: 20px 22px 24px;
@@ -110,8 +121,8 @@ ul { list-style: none; }
 .term-path { color: #67d4e8; }
 .cursor { animation: blink 1s steps(1) infinite; color: var(--accent); }
 @keyframes blink { 50% { opacity: 0; } }
-.tl { white-space: pre; }
-.js .tl { opacity: 0; }
+.tl { white-space: pre-wrap; overflow-wrap: anywhere; }
+.ascii-art { white-space: pre; }.js .tl { opacity: 0; }
 .js .tl.is-on { opacity: 1; }
 
 /* Buttons */
@@ -161,6 +172,19 @@ ul { list-style: none; }
     border: 1px solid var(--line-strong); padding: 4px 10px; border-radius: 4px;
 }
 
+/* Homelab diagram */
+.diagram { background: var(--bg-card); border: 1px solid var(--line); padding: 20px; }
+.diagram__scroll { overflow-x: auto; }
+.diagram svg { display: block; width: 100%; min-width: 640px; height: auto; font-family: var(--font-mono); font-size: 13px; }
+.diagram figcaption { margin-top: 14px; font-size: 0.9rem; color: var(--muted); }
+.d-node rect { fill: var(--bg); stroke: var(--line-strong); }
+.d-hot rect { stroke: var(--accent); }
+.d-node text { fill: var(--text); text-anchor: middle; }
+.d-group { fill: none; stroke: var(--line-strong); stroke-dasharray: 5 4; }
+.d-label { fill: var(--muted); font-size: 12px; }
+.d-line path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.d-arrow { fill: var(--accent); }
+
 /* Skills as a ruled list */
 .skills { border-top: 1px solid var(--line-strong); }
 .skills__row {
@@ -171,7 +195,7 @@ ul { list-style: none; }
 .skills dd { color: var(--muted); }
 
 /* Experience */
-.exp { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+.exp { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 28px; }
 .info-card { background: var(--bg-card); border: 1px solid var(--line); padding: 26px; }
 .info-card__type { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent); display: block; margin-bottom: 10px; }
 .info-card__title { font-size: 1.1rem; font-weight: 600; }
@@ -186,29 +210,6 @@ ul { list-style: none; }
 .footer__desc { color: var(--muted); margin-bottom: 28px; }
 .footer__links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 48px; }
 .footer__copy { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
-.footer__quote { font-family: 'Press Start 2P', var(--font-mono); font-size: 0.7rem; line-height: 1.8; color: var(--accent); margin-bottom: 20px; }
-.footer__quote svg { height: 1.2em; width: auto; vertical-align: middle; margin-left: 8px; fill: currentColor; }
-
-/* Hero extras */
-.facts { display: flex; gap: 8px 20px; flex-wrap: wrap; margin-top: 22px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
-.facts li::before { content: "▸ "; color: var(--accent); }
-.hero__learning { margin-top: 12px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
-.hero__learning span { color: var(--accent); }
-.link { color: var(--accent); border-bottom: 1px solid var(--line-strong); }
-.link:hover { border-color: var(--accent); }
-
-/* Homelab diagram */
-.diagram { background: var(--bg-card); border: 1px solid var(--line); padding: 20px; }
-.diagram__scroll { overflow-x: auto; }
-.diagram svg { display: block; width: 100%; min-width: 640px; height: auto; font-family: var(--font-mono); font-size: 13px; }
-.diagram figcaption { margin-top: 14px; font-size: 0.9rem; color: var(--muted); }
-.d-node rect { fill: var(--bg); stroke: var(--line-strong); }
-.d-hot rect { stroke: var(--accent); }
-.d-node text { fill: var(--text); text-anchor: middle; }
-.d-group { fill: none; stroke: var(--line-strong); stroke-dasharray: 5 4; }
-.d-label { fill: var(--muted); font-size: 12px; }
-.d-line path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
-.d-arrow { fill: var(--accent); }
 
 /* Mobile */
 @media (max-width: 850px) {
@@ -218,8 +219,16 @@ ul { list-style: none; }
     .nav__links { gap: 14px; }
 }
 
+@media (max-width: 520px) {
+    .nav__inner { padding: 0 16px; }
+    .nav__links { gap: 10px; }
+    .nav__links a { font-size: 0.8rem; }
+    .section { padding: 64px 16px; }
+    .hero { padding: 40px 16px 56px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .cursor { animation: none; }
-    .btn { transition: none; }
+    .btn, .skip-link { transition: none; }
 }
