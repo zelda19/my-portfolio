@@ -1,5 +1,3 @@
-// The one animated moment: terminal lines print in once on page load.
-// (The `js` class is added by an inline script in <head> so there is no flash.)
 (function () {
     const lines = document.querySelectorAll('#term .tl');
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
