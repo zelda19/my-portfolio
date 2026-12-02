@@ -1,0 +1,109 @@
+[
+  {
+    "id": "ame-docs",
+    "repo": "ame-docs",
+    "name": "Ame Docs",
+    "categories": ["software"],
+    "featured": true,
+    "status": "Linux x64 source candidate · not released",
+    "description": "Turn a scanned English page into editable text without uploading it.",
+    "result": "Manual desktop acceptance passed on Arch Linux. Three OCR passes over ten synthetic pages reported 100% character accuracy on that set. Final release checks are pending.",
+    "implementation": "Open a scan, review and correct the OCR output, then save it as Word or plain text.",
+    "stack": "Python · Tcl/Tk · Tesseract",
+    "link": "Ame Docs source"
+  },
+  {
+    "id": "ame-email",
+    "repo": "ame-email",
+    "name": "Ame Email",
+    "categories": ["automation", "web-development"],
+    "featured": true,
+    "status": "Source tag v1.0.0 · no GitHub Release",
+    "description": "Triage recruitment mail without giving up control of the inbox.",
+    "result": "The offline demo uses fictional mail. The README reports 47 passing automated tests and a smoke test with a dedicated Gmail test account.",
+    "implementation": "Phrase rules suggest labels for up to 50 messages, flag ambiguity, and wait for confirmation before applying selected labels.",
+    "stack": "Python · Flask · Jinja · Gmail API (optional)",
+    "link": "Ame Email source and mock demo"
+  },
+  {
+    "id": "ame-organizer",
+    "repo": "ame-organizer",
+    "name": "Ame Organizer",
+    "categories": ["software", "automation"],
+    "featured": true,
+    "status": "Public source · untagged",
+    "description": "Sort a cluttered Downloads folder without overwriting files.",
+    "result": "Tested on Linux with Python 3.14 using temporary folders. Moves require the same filesystem; undo is not a backup and power-loss recovery remains unverified.",
+    "implementation": "The CLI previews destinations, supports per-file approval, keeps both copies on name collisions, and records moves for undo.",
+    "stack": "Python standard library · SQLite · Linux CLI",
+    "link": "Ame Organizer source"
+  },
+  {
+    "id": "active-directory-home-lab",
+    "repo": "Active-Directory-Home-Lab-ame",
+    "name": "Active Directory Home Lab",
+    "categories": ["infrastructure", "systems-administration"],
+    "featured": true,
+    "status": "Homelab write-up · in progress",
+    "description": "Practice Windows domain administration on a Linux host.",
+    "resultLabel": "Documented outcome",
+    "result": "Promoted the server to the domain controller of a new lab forest. Organizational units, a test user, and Group Policy are not yet documented as complete.",
+    "implementation": "I configured a Windows Server VM with static networking and installed Active Directory Domain Services and DNS.",
+    "stack": "Fedora · KVM/QEMU · virt-manager · Windows Server 2022 Evaluation",
+    "link": "Active Directory lab write-up"
+  },
+  {
+    "id": "fedora-home-server",
+    "repo": "Home-Server",
+    "name": "Fedora Home Server",
+    "categories": ["infrastructure", "systems-administration"],
+    "status": "Homelab write-up",
+    "description": "Repurposed a laptop as a headless Fedora server and documented setting up Samba file sharing on the local network.",
+    "stack": "Fedora Server · Samba · systemd"
+  },
+  {
+    "id": "vaultwarden-caddy",
+    "repo": "bitwarden-ame",
+    "name": "Vaultwarden with Caddy",
+    "categories": ["infrastructure"],
+    "status": "Homelab write-up",
+    "description": "Documented a containerized password vault with Caddy for local HTTPS, including signup lockdown and SQLite backup considerations.",
+    "stack": "Vaultwarden · Caddy · Docker Compose · SQLite"
+  },
+  {
+    "id": "jellyfin-compose",
+    "repo": "jellyfin-docker",
+    "name": "Jellyfin with Docker Compose",
+    "categories": ["infrastructure"],
+    "status": "Homelab write-up",
+    "description": "Documented a containerized media server on Fedora, including Compose volume mappings and how libraries are scanned.",
+    "stack": "Jellyfin · Docker Compose · Fedora"
+  },
+  {
+    "id": "adguard-dns-lab",
+    "repo": "adguardhome-ame",
+    "name": "AdGuard Home DNS Lab",
+    "categories": ["infrastructure", "experiments"],
+    "status": "Lab experiment · teardown documented",
+    "description": "Tested local DNS filtering and documented why router DNS restrictions and laptop sleep made the setup unsuitable for network-wide use.",
+    "stack": "AdGuard Home · Docker · DNS"
+  },
+  {
+    "id": "thinkpad-linux-tuning",
+    "repo": "thinkpad-t495-cachyos",
+    "name": "ThinkPad Linux Tuning",
+    "categories": ["systems-administration", "experiments"],
+    "status": "Configuration write-up",
+    "description": "Documented a CachyOS kernel setup on Arch, GRUB troubleshooting, and power and fan tuning with idle and CPU-load observations.",
+    "stack": "Arch Linux · CachyOS kernel · GRUB · TLP · ThinkFan"
+  },
+  {
+    "id": "inventory-workbook",
+    "repo": "inventory-management-system",
+    "name": "Inventory Tracking Workbook",
+    "categories": ["automation"],
+    "status": "Spreadsheet project",
+    "description": "Track stock value and flag low inventory with formulas, conditional formatting, and charts. The README lists SQL and Power BI as future work.",
+    "stack": "Excel · formulas · conditional formatting · charts"
+  }
+]

@@ -3,20 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cee Jay Maghanoy | IT Support & Sysadmin</title>
-    <meta name="description" content="BS IT graduate with Cisco networking coursework. Linux, networking, and self-hosted Docker services. Open to entry-level IT support and sysadmin roles in Metro Manila.">
-    <meta name="theme-color" content="#050505">
+    <title>Cee Jay Maghanoy | IT Support, Linux & Python</title>
+    <meta name="description" content="Cee Jay Maghanoy’s portfolio: IT support, Linux administration, networking, and Python projects for document processing, email triage, and file automation.">
+    <meta name="theme-color" content="#0a0e17">
+    <link rel="canonical" href="https://zelda19.github.io/my-portfolio/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Cee Jay Maghanoy | IT Support & Sysadmin">
-    <meta property="og:description" content="BS IT graduate. Linux, networking, and self-hosted Docker services.">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23b6f03c' d='M50 10L70 45H30zM30 50L50 85H10zM70 50L90 85H50z'/%3E%3C/svg%3E">
-
-    <script>document.documentElement.classList.add('js');</script>
+    <meta property="og:url" content="https://zelda19.github.io/my-portfolio/">
+    <meta property="og:title" content="Cee Jay Maghanoy | IT Support, Linux & Python">
+    <meta property="og:description" content="Hands-on IT support, a self-hosted homelab, and Python tools for everyday work.">
+    <meta property="og:image" content="https://zelda19.github.io/my-portfolio/assets/ame-docs.png">
+    <meta property="og:image:alt" content="Ame Docs desktop app with a sample scan ready to review or export">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%236495ED' d='M50 10L70 45H30zM30 50L50 85H10zM70 50L90 85H50z'/%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/motion.js" defer></script>
 </head>
 <body>
 
@@ -24,7 +28,7 @@
 
     <header class="nav">
         <nav class="nav__inner" aria-label="Main">
-            <a href="#home" class="nav__logo">CJM</a>
+            <a href="#home" class="nav__logo" aria-label="CJM, back to top">CJM</a>
             <ul class="nav__links">
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#homelab">Homelab</a></li>
@@ -35,37 +39,26 @@
         </nav>
     </header>
 
-    <main id="main">
-        <section class="hero" id="home">
+    <main id="main" tabindex="-1">
+        <section class="hero" id="home" data-motion="intro">
             <div class="hero__inner">
                 <div class="hero__content">
                     <p class="hero__quote">
                         It's dangerous to go alone! Take this.
                         <svg viewBox="0 0 16 32" width="7" height="14" aria-hidden="true"><path d="M8 0l3 5v15H5V5z"/><rect x="1" y="20" width="14" height="3"/><rect x="7" y="23" width="2" height="6"/><rect x="6" y="29" width="4" height="2"/></svg>
                     </p>
-                    <h1 class="hero__title">Cee Jay<br>Maghanoy</h1>
-                    <p class="hero__subtitle">BS IT graduate with Cisco networking training. I run Linux servers, troubleshoot networks and hardware, and self-host my own services in Docker.</p>
+                    <h1 class="hero__title" aria-label="Cee Jay Maghanoy"><span class="hero__type-line" aria-hidden="true"><span>C</span><span>e</span><span>e</span><span> </span><span>J</span><span>a</span><span>y</span></span><br><span class="hero__type-line" aria-hidden="true"><span>M</span><span>a</span><span>g</span><span>h</span><span>a</span><span>n</span><span>o</span><span>y</span></span></h1>
+                    <p class="hero__role">IT support · Linux · Networking</p>
+                    <p class="hero__subtitle">BS IT graduate with hands-on support experience. I practice systems administration in my homelab and build Python apps and command-line tools for everyday work.</p>
                     <div class="hero__actions">
                         <a href="#projects" class="btn btn--primary">View projects</a>
-                        <a href="assets/Cee%20jay%20maghanoy_resume.pdf" class="btn btn--secondary" target="_blank" rel="noopener">View resume</a>
+                        <a href="assets/Cee%20jay%20maghanoy_resume.pdf" class="btn btn--secondary">View resume</a>
                     </div>
-                    <div class="hero__highlights">
-                        <span class="pill">Cisco networking</span>
-                        <span class="pill">Linux / CLI</span>
-                        <span class="pill">Docker & self-hosting</span>
-                    </div>
-                    <ul class="facts">
-                        <li>Rizal, PH</li>
-                        <li>Open to shifting schedules</li>
-                        <li>Available immediately</li>
-                    </ul>
-                    <p class="hero__learning"><span>learning:</span> Python, C, cloud fundamentals</p>
                 </div>
 
-                <div class="hero__terminal frame" role="group" aria-label="System info from my laptop">
-                    <div class="terminal__caption">[ame@archlinux] live setup</div>
-                    <div class="terminal__body" id="term">
-<pre class="ascii-art tl" aria-hidden="true">
+                <figure class="hero__terminal frame">
+                    <figcaption class="terminal__caption">Personal terminal snapshot <span>· Static</span></figcaption>
+<pre class="ascii-art" aria-hidden="true">
 ⠀⠀⠀⢀⡴⠲⣄⠀⠀⢀⡶⠲⡄⠀⣀⣀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⣀⣀⣀⣾⠁⠀⠹⠿⠟⠟⠀⠀⠙⣛⣉⡻⠿⠋⣿⣷⢦⣄⠀⠀⠀⠀⠀⠀
 ⠭⠭⣽⠇⠀⠶⠀⢴⣦⠀⠶⠆⠸⠯⠭⠄⠀⠀⠀⠀⠀⠙⢧⡀⠀⢀⣤⣤
@@ -75,142 +68,137 @@
 ⠀⠀⠈⠳⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠟⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠉⠿⠟⠛⠛⠻⠾⠛⠛⠛⠛⠻⠟⠛⠛⠻⠾⠃⠀⠀⠀⠀⠀⠀
 </pre>
-                        <div class="tl term-user">ame@archlinux</div>
-                        <div class="tl"><span class="term-label">OS:</span> Arch Linux x86_64</div>
-                        <div class="tl"><span class="term-label">Kernel:</span> Linux 7.3.3-1-cachyos</div>
-                        <div class="tl"><span class="term-label">Shell:</span> fish </div>
-                        <div class="tl"><span class="term-label">WM:</span> niri</div>
-                        <div class="tl"><span class="term-label">Terminal:</span> kitty </div>
-                        <div class="tl"><span class="term-label">CPU:</span> AMD Ryzen 5 PRO 3500U (8) @ 3.70 GHz</div>
-                        <div class="tl"><span class="term-label">GPU:</span> AMD Radeon Vega 8 Graphics</div>
-                        <div class="tl"><span class="term-label">Memory:</span> 1.30 GiB / 21.40 GiB</div>
-                        <div class="tl"><span class="term-user">ame@archlinux</span> <span class="term-path">~&gt;</span> <span class="cursor">|</span></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="projects">
-            <div class="container">
-                <h2 class="section__title">Projects</h2>
-                <div class="projects">
-
-                    <article class="project">
-                        <div class="project__preview">
-                            <span>Vaultwarden<br>+ Caddy</span>
-                            <img src="assets/vaultwarden.png" alt="Vaultwarden login screen" loading="lazy" onerror="this.remove()">
-                        </div>
-                        <div class="project__body">
-                            <h3 class="project__title">Bitwarden / Vaultwarden</h3>
-                            <p class="project__desc">Self-hosted password manager behind a Caddy reverse proxy with automatic local HTTPS. State and database live on an external SSD.</p>
-                            <div class="tags"><span class="tag">Docker</span><span class="tag">Caddy</span><span class="tag">Self-hosting</span></div>
-                            <a href="https://github.com/zelda19/bitwarden-ame" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
-                        </div>
-                    </article>
-
-                    <article class="project">
-                        <div class="project__preview">
-                            <span>AdGuard<br>Home</span>
-                            <img src="assets/adguard.png" alt="AdGuard Home dashboard" loading="lazy" onerror="this.remove()">
-                        </div>
-                        <div class="project__body">
-                            <h3 class="project__title">Self-hosted DNS & AdGuard Home</h3>
-                            <p class="project__desc">DNS filtering stack with AdGuard Home as a recursive resolver, so the local network no longer depends on third-party DNS providers.</p>
-                            <div class="tags"><span class="tag">Docker</span><span class="tag">AdGuard Home</span><span class="tag">Linux</span></div>
-                            <a href="https://github.com/zelda19/adguardhome-ame" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
-                        </div>
-                    </article>
-
-                    <article class="project">
-                        <div class="project__preview">
-                            <span>Jellyfin</span>
-                            <img src="assets/jellyfin.png" alt="Jellyfin home screen" loading="lazy" onerror="this.remove()">
-                        </div>
-                        <div class="project__body">
-                            <h3 class="project__title">Jellyfin Media Server</h3>
-                            <p class="project__desc">Containerized media server with persistent volume mapping and multi-user playback across the local network.</p>
-                            <div class="tags"><span class="tag">Docker</span><span class="tag">Jellyfin</span><span class="tag">Self-hosting</span></div>
-                            <a href="https://github.com/zelda19/jellyfin-docker" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
-                        </div>
-                    </article>
-                    
-                    <article class="project">
-                        <div class="project__preview">
-                            <span>OpenCode<br>AI Workflow</span>
-                            <img src="assets/opencode.png" alt="OpenCode running on Arch Linux" loading="lazy" onerror="this.remove()">
-                        </div>
-                        <div class="project__body">
-                            <h3 class="project__title">OpenCode AI Workflow</h3>
-                            <p class="project__desc">Agent setup on Arch Linux with three role-based agents, each pinned to a different model, plus a custom skill that cleans the system only after approval. Includes a documented test run with a failure and its fix.</p>
-                            <div class="tags"><span class="tag">OpenCode</span><span class="tag">AI agents</span><span class="tag">Arch Linux</span></div>
-                            <a href="https://github.com/zelda19/opencode-ai-workflow" target="_blank" rel="noopener" class="btn btn--accent">View project</a>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="homelab">
-            <div class="container">
-                <h2 class="section__title">How my homelab fits together</h2>
-                <figure class="diagram">
-                    <div class="diagram__scroll">
-                        <svg viewBox="0 0 760 270" role="img" aria-label="Network diagram: Internet to router to Arch Linux laptop, which runs Docker containers for Caddy, Vaultwarden, AdGuard Home and Jellyfin, with an external SSD for data.">
-                            <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="d-arrow"/></marker></defs>
-                            <rect x="480" y="10" width="260" height="250" class="d-group"/>
-                            <text x="496" y="30" class="d-label">Docker</text>
-                            <g class="d-node"><rect x="20" y="118" width="110" height="44"/><text x="75" y="145">Internet</text></g>
-                            <g class="d-node"><rect x="170" y="118" width="110" height="44"/><text x="225" y="145">Router</text></g>
-                            <g class="d-node d-hot"><rect x="320" y="118" width="130" height="44"/><text x="385" y="145">Arch laptop</text></g>
-                            <g class="d-node"><rect x="320" y="206" width="130" height="44"/><text x="385" y="233">External SSD</text></g>
-                            <g class="d-node"><rect x="500" y="42" width="220" height="40"/><text x="610" y="67">Caddy · reverse proxy</text></g>
-                            <g class="d-node"><rect x="500" y="98" width="220" height="40"/><text x="610" y="123">Vaultwarden</text></g>
-                            <g class="d-node"><rect x="500" y="154" width="220" height="40"/><text x="610" y="179">AdGuard Home · DNS</text></g>
-                            <g class="d-node"><rect x="500" y="210" width="220" height="40"/><text x="610" y="235">Jellyfin</text></g>
-                            <g class="d-line">
-                                <path d="M130 140H170" marker-end="url(#arr)"/>
-                                <path d="M280 140H320" marker-end="url(#arr)"/>
-                                <path d="M450 140H480" marker-end="url(#arr)"/>
-                                <path d="M385 162V206" marker-end="url(#arr)"/>
-                                <path d="M610 82V98" marker-end="url(#arr)"/>
-                            </g>
-                        </svg>
-                    </div>
-                    <figcaption>Caddy fronts Vaultwarden with local HTTPS. AdGuard Home answers DNS for the LAN. Vaultwarden data lives on the external SSD.</figcaption>
+                    <dl class="terminal__details">
+                        <div><dt>OS</dt><dd>Arch Linux x86_64</dd></div>
+                        <div><dt>Shell</dt><dd>fish</dd></div>
+                        <div><dt>Desktop</dt><dd>niri</dd></div>
+                        <div><dt>Terminal</dt><dd>kitty</dd></div>
+                    </dl>
                 </figure>
             </div>
         </section>
 
-        <section class="section" id="skills">
+        <section class="section" id="projects" data-motion="section">
+            <div class="container">
+                <h2 class="section__title">Selected projects</h2>
+                <div class="projects">
+                    <article class="project">
+                        <header class="project__header">
+                            <h3 class="project__title">Ame Docs</h3>
+                            <p class="project__status">01 / Linux x64 source candidate · not released</p>
+                        </header>
+                        <div class="project__group">
+                            <p>Turn a scanned English page into editable text without uploading it.</p>
+                            <p><strong>Demonstrated:</strong> Manual desktop acceptance passed on Arch Linux. Three OCR passes over ten synthetic pages reported 100% character accuracy on that set. Final release checks are pending.</p>
+                        </div>
+                        <div class="project__group">
+                            <p>Open a scan, review and correct the OCR output, then save it as Word or plain text.</p>
+                            <p class="project__stack">Python · Tcl/Tk · Tesseract</p>
+                        </div>
+                        <a class="project__link" href="https://github.com/zelda19/ame-docs">Ame Docs source <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project">
+                        <header class="project__header">
+                            <h3 class="project__title">Ame Email</h3>
+                            <p class="project__status">02 / Source tag v1.0.0 · no GitHub Release</p>
+                        </header>
+                        <div class="project__group">
+                            <p>Triage recruitment mail without giving up control of the inbox.</p>
+                            <p><strong>Demonstrated:</strong> The offline demo uses fictional mail. The README reports 47 passing automated tests and a smoke test with a dedicated Gmail test account.</p>
+                        </div>
+                        <div class="project__group">
+                            <p>Phrase rules suggest labels for up to 50 messages, flag ambiguity, and wait for confirmation before applying selected labels.</p>
+                            <p class="project__stack">Python · Flask · Jinja · Gmail API (optional)</p>
+                        </div>
+                        <a class="project__link" href="https://github.com/zelda19/ame-email">Ame Email source and mock demo <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project">
+                        <header class="project__header">
+                            <h3 class="project__title">Ame Organizer</h3>
+                            <p class="project__status">03 / Public source · untagged</p>
+                        </header>
+                        <div class="project__group">
+                            <p>Sort a cluttered Downloads folder without overwriting files.</p>
+                            <p><strong>Demonstrated:</strong> Tested on Linux with Python 3.14 using temporary folders. Moves require the same filesystem; undo is not a backup and power-loss recovery remains unverified.</p>
+                        </div>
+                        <div class="project__group">
+                            <p>The CLI previews destinations, supports per-file approval, keeps both copies on name collisions, and records moves for undo.</p>
+                            <p class="project__stack">Python standard library · SQLite · Linux CLI</p>
+                        </div>
+                        <a class="project__link" href="https://github.com/zelda19/ame-organizer">Ame Organizer source <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <article class="project">
+                        <header class="project__header">
+                            <h3 class="project__title">Active Directory Home Lab</h3>
+                            <p class="project__status">04 / Homelab write-up · in progress</p>
+                        </header>
+                        <div class="project__group">
+                            <p>Practice Windows domain administration on a Linux host.</p>
+                            <p><strong>Documented outcome:</strong> Promoted the server to the domain controller of a new lab forest. Organizational units, a test user, and Group Policy are not yet documented as complete.</p>
+                        </div>
+                        <div class="project__group">
+                            <p>I configured a Windows Server VM with static networking and installed Active Directory Domain Services and DNS.</p>
+                            <p class="project__stack">Fedora · KVM/QEMU · virt-manager · Windows Server 2022 Evaluation</p>
+                        </div>
+                        <a class="project__link" href="https://github.com/zelda19/Active-Directory-Home-Lab-ame">Active Directory lab write-up <span aria-hidden="true">↗</span></a>
+                    </article>
+                </div>
+                <a class="btn btn--secondary archive__link" href="projects.html">View all projects (10)</a>
+            </div>
+        </section>
+
+        <section class="section" id="homelab" data-motion="section">
+            <div class="container">
+                <h2 class="section__title">Homelab infrastructure</h2>
+                <p class="section__intro">Services I’ve worked with while practicing Linux administration and self-hosting. This is a record of lab work, not live status or a network map.</p>
+                <div class="infra">
+                    <svg class="diagram" viewBox="0 0 340 176" aria-hidden="true" focusable="false">
+                        <text x="20" y="25" class="d-label">SERVICE INVENTORY</text>
+                        <g class="d-node"><rect x="20" y="40" width="300" height="32"/><text x="34" y="61">Vaultwarden / Caddy</text></g>
+                        <g class="d-node"><rect x="20" y="82" width="300" height="32"/><text x="34" y="103">AdGuard Home</text></g>
+                        <g class="d-node"><rect x="20" y="124" width="300" height="32"/><text x="34" y="145">Jellyfin</text></g>
+                    </svg>
+                    <dl class="infra__details">
+                        <div><dt>Vaultwarden / Caddy</dt><dd>Self-hosted a Bitwarden-compatible vault and configured Caddy as a reverse proxy for local HTTPS.</dd></div>
+                        <div><dt>AdGuard Home</dt><dd>Worked with DNS filtering and its dashboard in the lab.</dd></div>
+                        <div><dt>Jellyfin</dt><dd>Set up a containerized media server and organized a local media library.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills" data-motion="section">
             <div class="container">
                 <h2 class="section__title">Technical skills</h2>
                 <dl class="skills">
                     <div class="skills__row"><dt>Operating systems</dt><dd>Linux (CachyOS, Arch, Fedora, Mint), Windows 11/10, Bash/Fish CLI administration</dd></div>
-                    <div class="skills__row"><dt>Networking</dt><dd>Cisco networking coursework, TCP/IP, static routing, DNS, firewall setup, network troubleshooting</dd></div>
+                    <div class="skills__row"><dt>Networking</dt><dd>Cisco networking coursework, TCP/IP, static IP configuration, DNS, network troubleshooting</dd></div>
                     <div class="skills__row"><dt>Containers & self-hosting</dt><dd>Docker, Docker Compose, Caddy reverse proxy, Vaultwarden, AdGuard Home, Jellyfin</dd></div>
-                    <div class="skills__row"><dt>Development & tools</dt><dd>Python, Git, JavaScript, HTML/CSS, VirtualBox, VS Code</dd></div>
+                    <div class="skills__row"><dt>Development & virtualization</dt><dd>Python, Git, JavaScript, HTML/CSS, KVM/QEMU, VirtualBox</dd></div>
                 </dl>
             </div>
         </section>
 
-        <section class="section" id="experience">
+        <section class="section" id="experience" data-motion="section">
             <div class="container">
-                <h2 class="section__title">Experience & credentials</h2>
+                <h2 class="section__title">Experience & education</h2>
                 <div class="exp">
                     <div class="info-card frame">
                         <span class="info-card__type">Work experience</span>
                         <h3 class="info-card__title">IT Intern, National Water Resources Board (NWRB)</h3>
                         <p class="info-card__date">October 2025 - December 2025</p>
                         <ul class="info-card__list">
-                            <li>Supported 50+ employees with hardware, software, and local network troubleshooting.</li>
+                            <li>Helped staff across departments with hardware troubleshooting and software maintenance.</li>
                             <li>Assisted IT staff with data center infrastructure monitoring and server room checks.</li>
                         </ul>
                     </div>
                     <div class="info-card frame">
-                        <span class="info-card__type">Certification & education</span>
+                        <span class="info-card__type">Coursework & education</span>
                         <h3 class="info-card__title">Cisco Networking Academy</h3>
-                        <p class="info-card__desc">Completed Introduction to Networks (CCNA) and Introduction to Cybersecurity</p>
+                        <p class="info-card__desc">Completed Introduction to Networks and Introduction to Cybersecurity.</p>
                         <div class="info-card__divider"></div>
                         <h3 class="info-card__title">BS in Information Technology</h3>
                         <p class="info-card__desc">ICCT Colleges (graduated December 2025)</p>
@@ -229,10 +217,9 @@
                 <a href="https://github.com/zelda19" target="_blank" rel="noopener" class="btn btn--secondary">GitHub</a>
                 <a href="https://linkedin.com/in/ceejaymaghanoy" target="_blank" rel="noopener" class="btn btn--secondary">LinkedIn</a>
             </div>
-            <p class="footer__copy">© Cee Jay Maghanoy. Built with HTML, CSS and JavaScript.</p>
+            <p class="footer__copy">© Cee Jay Maghanoy. Built with HTML and CSS.</p>
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
 </body>
 </html>
