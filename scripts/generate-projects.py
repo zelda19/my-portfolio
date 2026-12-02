@@ -66,7 +66,7 @@ def card(p, number=None):
         f'        <p>{escape(p["description"])}</p>',
     ]
     if "result" in p:
-        label = escape(p.get("resultLabel", "Demonstrated"))
+        label = escape(p.get("resultLabel", "Result"))
         lines.append(f'        <p><strong>{label}:</strong> {escape(p["result"])}</p>')
     lines += ['    </div>', '    <div class="project__group">']
     if "implementation" in p:
