@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Archive | Cee Jay Maghanoy</title>
+    <meta name="description" content="Public software, automation, and homelab projects by Cee Jay Maghanoy.">
+    <meta name="theme-color" content="#0a0e17">
+    <link rel="canonical" href="https://zelda19.github.io/my-portfolio/projects.html">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%236495ED' d='M50 10L70 45H30zM30 50L50 85H10zM70 50L90 85H50z'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/projects.js" defer></script>
+    <script src="js/motion.js" defer></script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="nav">
+        <nav class="nav__inner" aria-label="Main">
+            <a href="index.html" class="nav__logo" aria-label="CJM, Home">CJM</a>
+            <a class="project__link" href="index.html#projects">← Home</a>
+        </nav>
+    </header>
+
+    <main class="section" id="main" tabindex="-1" data-motion="section">
+        <div class="container">
+            <h1 class="section__title">Project archive</h1>
+            <p class="section__intro">Public projects and software, automation, and systems administration.</p>
+            <form class="archive__filters" id="project-filters" hidden role="search" aria-label="Filter projects">
+                <label for="project-search">Search projects
+                    <input id="project-search" type="search" placeholder="Name, topic, or technology">
+                </label>
+                <label for="project-category">Category
+                    <select id="project-category">
+                        <option value="">All categories</option>
+                        <option value="software">Software</option>
+                        <option value="automation">Automation</option>
+                        <option value="web-development">Web development</option>
+                        <option value="infrastructure">Infrastructure</option>
+                        <option value="systems-administration">Systems administration</option>
+                        <option value="experiments">Experiments</option>
+                    </select>
+                </label>
+                <button type="reset" class="btn btn--secondary">Reset filters</button>
+            </form>
+            <p class="archive__count" id="project-count" role="status">10 projects</p>
+            <p class="archive__empty" id="project-empty" hidden>No matches. Try another search or reset the filters.</p>
+            <div class="projects">
+                <article class="project" id="ame-docs" data-categories="software">
+                    <header class="project__header">
+                        <h2 class="project__title">Ame Docs</h2>
+                        <p class="project__status">Linux x64 source candidate · not released</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Turn a scanned English page into editable text without uploading it.</p>
+                        <p><strong>Demonstrated:</strong> Manual desktop acceptance passed on Arch Linux. Three OCR passes over ten synthetic pages reported 100% character accuracy on that set. Final release checks are pending.</p>
+                    </div>
+                    <div class="project__group">
+                        <p>Open a scan, review and correct the OCR output, then save it as Word or plain text.</p>
+                        <p class="project__stack">Python · Tcl/Tk · Tesseract</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/ame-docs">Ame Docs source <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="ame-email" data-categories="automation web-development">
+                    <header class="project__header">
+                        <h2 class="project__title">Ame Email</h2>
+                        <p class="project__status">Source tag v1.0.0 · no GitHub Release</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Recruitment mail without giving up control of the inbox.</p>
+                        <p><strong>Demonstrated:</strong> The offline demo uses fictional mail. The README reports 47 passing automated tests and a smoke test with a dedicated Gmail test account.</p>
+                    </div>
+                    <div class="project__group">
+                        <p>Phrase rules suggest labels for up to 50 messages, flag ambiguity, and wait for confirmation before applying selected labels.</p>
+                        <p class="project__stack">Python · Flask · Jinja · Gmail API (optional)</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/ame-email">Ame Email source and mock demo <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="ame-organizer" data-categories="software automation">
+                    <header class="project__header">
+                        <h2 class="project__title">Ame Organizer</h2>
+                        <p class="project__status">Public source · untagged</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Sort a cluttered Downloads folder without overwriting files.</p>
+                        <p><strong>Demonstrated:</strong> Tested on Linux with Python 3.14 using temporary folders. Moves require the same filesystem; undo is not a backup and power-loss recovery remains unverified.</p>
+                    </div>
+                    <div class="project__group">
+                        <p>The CLI previews destinations, supports per-file approval, keeps both copies on name collisions, and records moves for undo.</p>
+                        <p class="project__stack">Python standard library · SQLite · Linux CLI</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/ame-organizer">Ame Organizer source <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="active-directory-home-lab" data-categories="infrastructure systems-administration">
+                    <header class="project__header">
+                        <h2 class="project__title">Active Directory Home Lab</h2>
+                        <p class="project__status">Homelab write-up · in progress</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Practice Windows domain administration on a Linux host.</p>
+                        <p><strong>Documented outcome:</strong> Promoted the server to the domain controller of a new lab forest. Organizational units, a test user, and Group Policy are not yet documented as complete.</p>
+                    </div>
+                    <div class="project__group">
+                        <p>I configured a Windows Server VM with static networking and installed Active Directory Domain Services and DNS.</p>
+                        <p class="project__stack">Fedora · KVM/QEMU · virt-manager · Windows Server 2022 Evaluation</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/Active-Directory-Home-Lab-ame">Active Directory lab write-up <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="fedora-home-server" data-categories="infrastructure systems-administration">
+                    <header class="project__header">
+                        <h2 class="project__title">Fedora Home Server</h2>
+                        <p class="project__status">Homelab write-up</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Repurposed a laptop as a headless Fedora server and documented setting up Samba file sharing on the local network.</p>
+                    </div>
+                    <div class="project__group">
+                        <p class="project__stack">Fedora Server · Samba · systemd</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/Home-Server">Fedora Home Server repository <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="vaultwarden-caddy" data-categories="infrastructure">
+                    <header class="project__header">
+                        <h2 class="project__title">Vaultwarden with Caddy</h2>
+                        <p class="project__status">Homelab write-up</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Documented a containerized password vault with Caddy for local HTTPS, including signup lockdown and SQLite backup considerations.</p>
+                    </div>
+                    <div class="project__group">
+                        <p class="project__stack">Vaultwarden · Caddy · Docker Compose · SQLite</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/bitwarden-ame">Vaultwarden with Caddy repository <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="jellyfin-compose" data-categories="infrastructure">
+                    <header class="project__header">
+                        <h2 class="project__title">Jellyfin with Docker Compose</h2>
+                        <p class="project__status">Homelab write-up</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Documented a containerized media server on Fedora, including Compose volume mappings and how libraries are scanned.</p>
+                    </div>
+                    <div class="project__group">
+                        <p class="project__stack">Jellyfin · Docker Compose · Fedora</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/jellyfin-docker">Jellyfin with Docker Compose repository <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="adguard-dns-lab" data-categories="infrastructure experiments">
+                    <header class="project__header">
+                        <h2 class="project__title">AdGuard Home DNS Lab</h2>
+                        <p class="project__status">Lab experiment · teardown documented</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Tested local DNS filtering and documented why router DNS restrictions and laptop sleep made the setup unsuitable for network-wide use.</p>
+                    </div>
+                    <div class="project__group">
+                        <p class="project__stack">AdGuard Home · Docker · DNS</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/adguardhome-ame">AdGuard Home DNS Lab repository <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="thinkpad-linux-tuning" data-categories="systems-administration experiments">
+                    <header class="project__header">
+                        <h2 class="project__title">ThinkPad Linux Tuning</h2>
+                        <p class="project__status">Configuration write-up</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Documented a CachyOS kernel setup on Arch, GRUB troubleshooting, and power and fan tuning with idle and CPU-load observations.</p>
+                    </div>
+                    <div class="project__group">
+                        <p class="project__stack">Arch Linux · CachyOS kernel · GRUB · TLP · ThinkFan</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/thinkpad-t495-cachyos">ThinkPad Linux Tuning repository <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project" id="inventory-workbook" data-categories="automation">
+                    <header class="project__header">
+                        <h2 class="project__title">Inventory Tracking Workbook</h2>
+                        <p class="project__status">Spreadsheet project</p>
+                    </header>
+                    <div class="project__group">
+                        <p>Track stock value and flag low inventory with formulas, conditional formatting, and charts. The README lists SQL and Power BI as future work.</p>
+                    </div>
+                    <div class="project__group">
+                        <p class="project__stack">Excel · formulas · conditional formatting · charts</p>
+                    </div>
+                    <a class="project__link" href="https://github.com/zelda19/inventory-management-system">Inventory Tracking Workbook repository <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
